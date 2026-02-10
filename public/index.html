@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>タロット占いチャット</title>
+  <link rel="stylesheet" href="styles/index.css">
+</head>
+<body>
+
+<!-- ===== 启动画面（新增） ===== -->
+<div id="start-screen">
+  <img src="images/start-bg.png" alt="Tarot Start">
+  <button id="start-btn">START</button>
+</div>
+
+<!-- ===== 你原来的 App 内容（不动） ===== -->
+<div class="container">
+  <div id="chat" class="chat-container"></div>
+
+  <div class="input-area">
+    <input type="text" id="user-input" placeholder="質問を入力してください…" />
+    <button id="send-btn">↑</button>
+  </div>
+</div>
+
+<script src="js/tarot.js"></script>
+<script src="js/tarotLogic.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
